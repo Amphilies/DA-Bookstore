@@ -1,0 +1,13 @@
+* {
+    color: white;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body {
+    background-color: rgb(9, 9, 52);
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}

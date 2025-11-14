@@ -1,0 +1,26 @@
+header {
+    background-color: rgb(0, 0, 185);
+
+    width: 100%;
+    padding: 10px 0px 10px 50px;
+
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+header>img {
+    height: 50px;
+}
+
+header>h2 {
+    margin: 0;
+    padding-left: 10px;
+    padding-right: 5px;
+}
+
+main {
+    padding: 50px 0;
+}
+
+footer {}
